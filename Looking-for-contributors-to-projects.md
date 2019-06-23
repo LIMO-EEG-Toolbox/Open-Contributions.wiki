@@ -20,6 +20,6 @@ Yep, that's pain we did not wrote unitest - got to do that
 
 decoding in time across channels/IC/freq is something that would be nice to have
 
-# testing for onset
+# sorting out cluster inference
 
-This quite a difficult thing to do ! we have some idea but no much time
+cluster inference and tfce are great, but we lose in inferential resolution - a solution is [all resolution inference](https://www.sciencedirect.com/science/article/pii/S105381191830675X), this would be great to have this implemented @behinger
