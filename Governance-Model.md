@@ -1,6 +1,6 @@
 ## Welcome to the Open-Contributions wiki!
 
-LIMO EEG is both open source and open development. That means that anyone can contribute to the project. The contribution of an individual could be more than just coding, it could be documentation, testing, outreach via social media or ideas.
+LIMO MEEG is both open source and open development. That means that anyone can contribute to the project. The contribution of an individual could be more than just coding, it could be documentation, testing, outreach via social media or ideas.
 
 ## Governance
 
